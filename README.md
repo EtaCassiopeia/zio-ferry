@@ -17,7 +17,7 @@ many batches run at once and how many inputs may wait. Each caller gets its own 
 </p>
 
 ```scala
-libraryDependencies += "io.github.etacassiopeia" %% "zio-ferry" % "0.3.0"
+libraryDependencies += "io.github.etacassiopeia" %% "zio-ferry" % "0.4.0"
 ```
 
 ```scala
