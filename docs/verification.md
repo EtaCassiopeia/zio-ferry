@@ -5,7 +5,9 @@ flight, a batch out of order. Example-based tests cover only the interleavings s
 covers every interleaving of a protocol that may not be the one the code runs. Ferry is checked in layers. The layers
 are tied together so that **the model and the code cannot drift apart without a test failing**. See
 [0002](decisions/0002-layered-verification.md), [0017](decisions/0017-model-conformance.md) and
-[0018](decisions/0018-deterministic-simulation.md).
+[0018](decisions/0018-deterministic-simulation.md). The blog series
+[Keeping the code and the model honest](https://medium.com/@zainalpour_79971/your-tla-model-is-a-second-implementation-nobody-runs-e19833d94e56) tells the same story at
+length, step by step.
 
 ## How a model drifts from its code
 

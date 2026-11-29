@@ -80,6 +80,7 @@ nav:
       - The engine: architecture/engine.md
       - Running on a fleet: architecture/fleet.md
   - Verification: verification.md
+  - Blog series: https://medium.com/@zainalpour_79971/your-tla-model-is-a-second-implementation-nobody-runs-e19833d94e56
   - Design:
       - Decision records:
           - decisions/README.md

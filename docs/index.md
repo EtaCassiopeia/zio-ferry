@@ -32,7 +32,9 @@ until [0013](decisions/0013-rename-to-ferry.md).
 - **One caller's bad input fails only that caller**, if the batch call reports outcomes per input.
 
 These are checked by simulations that inject crashes, lost responses and interruptions, by stress tests on the real
-scheduler, and by [TLA+ models](verification.md) that check every interleaving of the protocol.
+scheduler, and by [TLA+ models](verification.md) that check every interleaving of the protocol. How the code is kept in step with
+the models, and where that stops, is the subject of a blog series:
+**[Keeping the code and the model honest](https://medium.com/@zainalpour_79971/your-tla-model-is-a-second-implementation-nobody-runs-e19833d94e56)**.
 
 ## At a glance
 
